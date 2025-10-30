@@ -1,0 +1,55 @@
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Client (React/Node)
+client/node_modules/
+client/dist/
+client/dist-ssr/
+client/.vite/
+client/coverage/
+client/*.log
+client/npm-debug.log*
+client/yarn-debug.log*
+client/yarn-error.log*
+client/pnpm-debug.log*
+client/lerna-debug.log*
+
+# Server (.NET)
+server/**/bin/
+server/**/obj/
+server/**/*.user
+server/**/*.suo
+server/**/*.userosscache
+server/**/*.sln.docstates
+server/**/publish/
+server/**/.vs/
+
+# .NET artifacts
+*.dll
+*.exe
+*.pdb
+*.cache
+*.nupkg
+*.snupkg
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/
+*.log
+
+# OS
+Thumbs.db
